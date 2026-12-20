@@ -53,3 +53,5 @@ if uploaded and st.button("Find similar hoodies", type="primary"):
             st.caption(f"{p.get('store', '')} · {round(p['similarity'] * 100)}% match")
             st.markdown(f"### £{float(p['price']):.2f}")
             st.link_button("View at retailer", p["url"], use_container_width=True)
+st.divider()
+st.caption("Built by Solomon Adepoju · [fsdportfolio.com](https://fsdportfolio.com)")
